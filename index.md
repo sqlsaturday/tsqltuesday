@@ -4,28 +4,32 @@ title: "T-SQL Tuesday"
 ---
 
 ## The Current Invitation
-The current invitation (November 2026) is for [T-SQL Tuesday #204](../204). The next invitation should be released on December 1, 2026.
+The current invitation (December 2026) is for [T-SQL Tuesday #205](../205). The next invitation should be released on January 5, 2027.
 
-## Are blogs still relevant?
+## How has AI changed your workday?
 
-[Invitation](https://desertdba.com/t-sql-tuesday-204-are-blogs-still-relevant/) and [roundup](https://desertdba.com/t-sql-tuesday-204-are-blogs-still-relevant-roundup/) from [Jeff Iannucci](https://desertdba.com/)
+It’s natural for organizations I advise on AI to ask how I use AI myself, the topic seemed a natural for me as #205’s host. Many assume I have an agent running every corner of my life. The truth is less flashy and more on the useful side.  I’ve never believed that MORE AI is BETTER AI and it matters more using the RIGHT AI. I’m more likely to disable AI built into applications, and I’ll often ask AI how to do it, which it’s quite good at. My go-to is Claude, and my history shows two clear patterns: a lot of odd questions and a lot of code I needed yesterday.
 
-In 2009, right around the time [T-SQL Tuesday](https://tsqltuesday.com/) was getting started, I wasn’t a very good at SQL Server. I could install it, check some boxes, and restart the server if there were problems. But that was about it.
+I work across many platforms each week, but I’m one of the few at Redgate who knows Oracle deeply, so I may be the go-to person for the entire company. Questions come from sales, support, product, engineering, marketing and customers. Demos need building, environments need standing up, answers need to be accurate and content needs writing. Before AI, one person couldn’t have scaled to that. I’d have been the bottleneck, and good opportunities would have waited or gone without.
 
-That year I found myself looking for my next job as a Database Administrator. I went to an interview with a large healthcare company all ready to answer technical questions and give reasons why they should hire me, and the interviewer starts by asking me: **“What SQL Server blogs do you read?”**
+AI is my research assistant. Oracle is a deep product with decades of features, licensing challenges and version-specific behavior. I’m wired to be risk-averse, so even when I ABSOLUTELY know the answer, I still use AI to confirm nothing has changed. Oracle doesn’t always document clearly, and confirmation may be behind a paywall, so I always ask for the reference link and read it myself. 
 
-I was frozen, because I didn’t read any database blogs. I didn’t even know there were such things. I read blogs about sports or music or any number of frivolous things, but nothing then that related to databases or SQL Server. I blurted out something about “Microsoft blogs” and continued with the interview, a bit shaken. Ultimately, I didn’t get offered the job.
+I’ve been told I’ve forgotten more about Oracle than most people know, but the day you say you’re adamantly right is the day you’ll be wrong. The links tell me when an answer is right, when it’s close, and when it needs testing in a container before it goes near a customer. AI doesn’t replace my knowledge or experience; it simply shortens the path to the part where my experience does the real work.
 
-But that question haunted me so much that afterwards I started seeking out blogs, and later other forms of media produced by people in the data community. That sharing of free information in blogs has made a massive difference for my career path. Obviously, at some point I started my own blog, which I dare say has made a significant impact in my skills and employment.
+I also upload content I’ve already built or written and tell Claude how to shape it into what I need. It already has the context of what I know, which keeps it within the guardrails I’m working to.
 
-But…have times changed since 2009? **Are blogs still relevant?**
+That’s what doing more with less looks like. AI isn’t doing my job. It’s removing the parts that used to eat my day, so I can support an entire company as an individual contributor with no backup. I do have a couple of agents that clean up my email and create tasks and calendar entries, but I’m a DBA with control issues. As an AI advisor, I also see risks in many agent-driven tasks and believe some work is still good practice to do myself.
+
+My second most common use is code generation, often in VS Code, and I know this makes the database world skittish. I’m not handing off engineering but handing off the first draft.
+
+I don’t need to spend hours writing a load generator that runs high-concurrency queries against the Sales History, HR and Customer Orders schemas from a Podman container when my goal is the AWR report afterward. The same goes for a PL/SQL query against V$SQLTEXT for a Solutions Engineer, a materialized view example for a customer or a Podman command to stand up Oracle 26ai Free. Claude handles these like my own personal Oracle junior DBA.
+
+My time goes into reviewing the output, correcting it and optimizing it. Generated code is a draft, and if you don’t know enough to know when it’s wrong or how to correct it, then you shouldn’t be shipping it.
+
+I can do a brain dump like no one else, so I use Claude as my editor to keep me concise. That covers conference feedback reports, PDXWIT meetup announcements and answers for CIO audiences. I bring the content, opinions and experience. AI tightens the language and catches what I’ve left unclear.
+
+So even though I talk a lot about AI, build a lot with AI for organizations, my own AI usage is pretty simple and straightforward. It serves me well and I’m content with the use of it and my value to any organization outside of what AI brings.
 
 ## The invitation
 
-For this T-SQL Tuesday, I’m asking folks to share why they do or don’t think the blog platform is still relevant for those of us working with databases.
-
-I realize it’s a bit odd to ask folks to write a blog post about the relevance of blogs, and how that might tilt the resulting content, but I also know there are a lot of folks who have lapsed in their blogging in recent years. I’m wondering if that’s an issue of being too busy, or not having enough to say, or just not being interested in this medium anymore.
-
-There are no wrong answers. You can talk about your favorite reasons for blogs as either an author or a reader, or even share a short list your favorite blogs and their reasons for relevance to you.
-
-Conversely, you can talk about alternative media you use to learn about all the new things. Or even respond on an alternative medium and link it here (which might be a first for T-SQL Tuesdays). Or, if you have lapsed in blogging and reading blogs, share the reasons. Heck, you can even reminisce about “the good old days” of…whatever you think made up the good old days of blogging.
+As with any T-SQL Tuesday, I want to hear from you. Write a post on **How AI Has Changed Your Day-to-Day Work and Life, publish it by December 8, 2026, link back to this post and use the #tsql2sday hashtag** so I can find it for the roundup. Tell us what AI you use, what you don’t, where it saves you time and where you’ve learned not to trust it. The odd questions count, the code counts and so do the stories about what didn’t work or any thoughts on why AI is the savior or curse of tech!

@@ -129,6 +129,8 @@ David Bryce Howard – Hosted: 1 ([026](../026))
 
 [Kay Sauter](https://www.kayondata.com/) – Hosted: 1 ([169](../169))
 
+[Kellyn Gorman](https://dbakevlar.com/) – Hosted: 1 ([205](../205))
+
 [Ken Fisher](https://sqlstudies.com/) – Hosted: 4 ([063](../063), [085](../085), [127](../127), [150](../150))
 
 [Ken Wilson](http://sqlbama.com/) – Hosted: 1 ([069](../069))
