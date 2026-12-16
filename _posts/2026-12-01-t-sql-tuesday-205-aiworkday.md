@@ -10,9 +10,10 @@ categories:
 tags:
     - '2026'
     - 'career'
+    - 'AI'
 ---
 
-[Invitation](https://dbakevlar.com/2026/12/doing-more-with-less-how-ai-changed-my-workday/) from [Kellyn Gorman](https://dbakevlar.com/)
+[Invitation](https://dbakevlar.com/2026/12/doing-more-with-less-how-ai-changed-my-workday/) and [Roundup](https://dbakevlar.com/2026/12/t-sql-tuesday-205-roundup-how-ai-has-changed-the-way-we-work/) from [Kellyn Gorman](https://dbakevlar.com/)
 
 ## How has AI changed your workday?
 
