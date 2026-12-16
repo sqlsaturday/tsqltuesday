@@ -6,6 +6,8 @@ title: "T-SQL Tuesday"
 ## The Current Invitation
 The current invitation (December 2026) is for [T-SQL Tuesday #205](../205). The next invitation should be released on January 5, 2027.
 
+[Invitation](https://dbakevlar.com/2026/12/doing-more-with-less-how-ai-changed-my-workday/) and [Roundup](https://dbakevlar.com/2026/12/t-sql-tuesday-205-roundup-how-ai-has-changed-the-way-we-work/) from [Kellyn Gorman](https://dbakevlar.com/)
+
 ## How has AI changed your workday?
 
 It’s natural for organizations I advise on AI to ask how I use AI myself, the topic seemed a natural for me as #205’s host. Many assume I have an agent running every corner of my life. The truth is less flashy and more on the useful side.  I’ve never believed that MORE AI is BETTER AI and it matters more using the RIGHT AI. I’m more likely to disable AI built into applications, and I’ll often ask AI how to do it, which it’s quite good at. My go-to is Claude, and my history shows two clear patterns: a lot of odd questions and a lot of code I needed yesterday.
